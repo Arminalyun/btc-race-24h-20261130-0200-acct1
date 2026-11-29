@@ -9,7 +9,7 @@ Strategy: Momentum Breakout on 1-minute cbBTC bars.
   bar's range is the activity proxy).
 - Position: 100% of cash, one position at a time, long only.
 - Exit (sell everything) when momentum weakens: EMA 9 crosses back below
-  EMA 21, or RSI(14) falls under 45, or take profit +120 bps, or stop loss
+  EMA 21, or RSI(14) falls under 50, or take profit +120 bps, or stop loss
   -40 bps (both measured on the position's value vs its cost).
 
 Everything is a pure function of the bars seen so far: no clock, no network,
@@ -35,7 +35,10 @@ RSI_MAX = 85
 RES_N = 30            # resistance: high of the previous RES_N bars
 RANGE_MULT = 2.0      # breakout bar range >= RANGE_MULT x 60-bar median range
 RANGE_MED_N = 60
-RSI_EXIT = 45         # momentum faded
+RSI_EXIT = 50         # momentum faded: exit the fade earlier (RSI<50
+                      # instead of 45) to lock gains before the reversal;
+                      # sweep: dev +$11.53 -> +$12.36, 6-window total
+                      # +$2.05 -> +$3.82, worst window unchanged -$6.66
 TP_BPS = 120          # take profit, bps on position value vs cost
 SL_BPS = 40           # stop loss, bps on position value vs cost
 MIN_BARS = 30         # bars of history needed before trading

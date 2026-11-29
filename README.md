@@ -15,7 +15,7 @@ bars with $1,000 of paper money, racing live for 24 hours.
   (high−low) is at least 2× the 60-bar median range — real activity behind
   the break (the bars carry no volume, so range is the activity proxy).
 - **Position:** 100% of cash, one position at a time, long only.
-- **Exit:** EMA 9 crosses back below EMA 21, or RSI(14) falls under 45,
+- **Exit:** EMA 9 crosses back below EMA 21, or RSI(14) falls under 50,
   or take profit +120 bps, or stop loss −40 bps (on position value vs cost).
 
 ## Run
